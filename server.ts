@@ -88,7 +88,7 @@ async function bootstrap() {
     app.use(vite.middlewares);
   }
 
-  app.listen(env.port, '3000', () => {
+  app.listen(env.port, '0.0.0.0', () => {
     console.log(`FreshGuard server listening on http://localhost:${env.port}`);
   });
 }

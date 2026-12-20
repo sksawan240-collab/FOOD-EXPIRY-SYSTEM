@@ -1,0 +1,6 @@
+{
+  "name": "FreshGuard – Smart Food Expiry Reminder System",
+  "description": "Manage food products, track expiry dates, reduce food waste, and automate email reminders with FreshGuard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
